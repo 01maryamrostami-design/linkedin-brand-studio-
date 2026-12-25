@@ -1,0 +1,6 @@
+private/
+*.private.md
+profile.md
+voice.md
+.env
+.env.*
